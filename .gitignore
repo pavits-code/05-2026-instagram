@@ -1,0 +1,6 @@
+# Compiled stuff #
+*.exe
+
+# In/Out files #
+*.in
+*.out
